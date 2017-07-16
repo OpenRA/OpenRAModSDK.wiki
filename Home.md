@@ -1,1 +1,1 @@
-Welcome to the OpenRAModTemplate wiki!  Please see the pages to the right for more information.
+Welcome to the OpenRA Mod SDK wiki!  Please see the pages to the right for more information.
