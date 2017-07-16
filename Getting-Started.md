@@ -1,5 +1,3 @@
-___This page is an incomplete stub.  Please help us expand it with more content!___
-
 The OpenRA SDK includes an `example` mod that demonstrates the environment, but it is missing most of the core definitions that are required for a basic game.  For this reason, we recommend that you start your project by copying and adapting one of our official OpenRA mods using the following procedure:
 
 * Run `make` or `make.cmd` from the SDK directory to download the engine and dependencies, and make sure that you can successfully launch the example mod.  It should show you a black screen with a "Quit" button.
