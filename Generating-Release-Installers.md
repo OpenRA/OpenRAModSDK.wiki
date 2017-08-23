@@ -4,7 +4,8 @@ When you are ready to release your project, you can generate installers for your
 The mod SDK currently supports generating installers for Windows and macOS only.  If you would like to support additional platforms then please consider filing a pull request!
 
 ##### Automatic builds
-You can configure GitHub and Travis CI to automatically build installers when you push a git tag:
+
+We recommend that mods configure automatic builds using Travis CI.  This allows you to draft a release through the GitHub web interface, and have your mod installers build automatically "in the cloud".
 
 * Review the packaging configuration in `mod.config` and update as necessary
 * Follow the [Travis CI Setup Guide](https://github.com/OpenRA/OpenRAModSDK/wiki/Travis-CI) to enable Travis CI integration
