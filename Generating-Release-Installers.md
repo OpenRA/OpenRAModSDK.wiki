@@ -3,7 +3,7 @@ ___This page is an incomplete stub.  Please help us expand it with more content!
 When you are ready to release your project, you can generate installers for your players.
 The mod SDK currently supports generating installers for Windows and macOS only.  If you would like to support additional platforms then please consider filing a pull request!
 
-##### Automatic builds
+## Automatic builds
 
 We recommend that mods configure automatic builds using Travis CI.  This allows you to draft a release through the GitHub web interface, and have your mod installers build automatically "in the cloud".
 
@@ -13,7 +13,10 @@ We recommend that mods configure automatic builds using Travis CI.  This allows 
 * Enter a tag name (which will be used as the version for the release) and give the release a human-readable title and description.
 * Travis CI will now automatically generate installers and upload them to the release page.  We recommend opening your Travis CI dashboard to follow the build process so that you can respond to and fix any errors that might occur.
 
-##### Manual builds
+## Manual builds
+
+If you wish to manually build installers for testing or private release, then you can run the packaging scripts manually from a Linux or macOS machine.
+
 * Review the packaging configuration in `mod.config` and update as necessary.
 * Open a terminal in the SDK root directory.
 * Run `./packaging/package-all.sh <version tag> <path to output directory>`. The version tag will be automatically written into your mod.yaml and installer filenames.  For example, to compile an "alpha-1.0" release and save the output files to your home directory, you would run `./packaging/package-all.sh alpha-1.0 ~`.
