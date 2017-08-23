@@ -6,9 +6,11 @@ The mod SDK currently supports generating installers for Windows and macOS only.
 ##### Automatic builds
 You can configure GitHub and Travis-CI to automatically build installers when you push a git tag:
 
-* Review the packaging configuration in `mod.config` and update as necessary.
-* TODO: Provide instructions for configuring Travis for automatic compilation
-* TODO: Provide instructions for `git tag`.
+* Review the packaging configuration in `mod.config` and update as necessary
+* Follow the [[Travis-CI Setup Guide] to enable Travis CI integration
+* When you are ready to push a new release, go to the Releases section of your repository and press the "Draft a new release" button.
+* Enter a tag name (which will be used as the version for the release) and give the release a human-readable title and description.
+* Travis CI will now automatically generate installers and upload them to the release page.  We recommend opening your Travis CI dashboard to follow the build process so that you can respond to and fix any errors that might occur.
 
 ##### Manual builds
 * Review the packaging configuration in `mod.config` and update as necessary.
