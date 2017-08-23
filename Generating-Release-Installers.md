@@ -1,4 +1,4 @@
-___This page is an incomplete stub.  Please help us expand it with more content!___
+___This page contains all the basic information, but could use some polish and simplifications.  Please help us make it more understandable!___
 
 When you are ready to release your project, you can generate installers for your players.
 The mod SDK currently supports generating installers for Windows and macOS only.  If you would like to support additional platforms then please consider filing a pull request!
