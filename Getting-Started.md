@@ -1,6 +1,10 @@
-The OpenRA SDK includes an `example` mod that demonstrates the environment, but it is missing most of the core definitions that are required for a basic game.  For this reason, we recommend that you start your project by copying and adapting one of our official OpenRA mods using the following procedure:
+The OpenRA Mod SDK includes an `example` mod that demonstrates the environment.  As a first step, you should try building and running this mod to make sure that everything is working before you change anything to suit your mod.
+1. Download the latest version of the SDK from the [Releases page](https://github.com/OpenRA/OpenRAModSDK/releases) or using your git client.  We recommend that you always use the latest tagged release, as the master branch may have incomplete or insufficiently tested changes.
+2. Compile the example mod.  If you are on Windows then double click `make.cmd` and then type `all` when you are presented with the list of commands.  If you are on macOS or Linux then open terminal in the root of the SDK directory and then run `make`.
+3. Run the example mod.  If you are on Windows then double click `launch-game.cmd`.  If you are on macOS or Linux then open terminal in the root of the SDK directory and then run `./launch-game.sh`.  The example mod should show a grey "Quit" button on a black screen.
 
-* Run `make` or `make.cmd` from the SDK directory to download the engine and dependencies, and make sure that you can successfully launch the example mod.  It should show you a black screen with a "Quit" button.
+Unfortunately, the example mod is missing many of the core definitions that are required for a basic game.  We hope to eventually change this, but for now the best approach to creating a new mod is to copy and then adapt/replace parts from one of the official OpenRA mods.
+
 * Delete the `mods/example` directory.
 * Choose one of the default OpenRA mods to use as a base for your mod.  In this example we will assume you are copying `cnc`.
 * Choose a new internal name / id for you mod.  In this example we will assume you are using `mynewmod`.
