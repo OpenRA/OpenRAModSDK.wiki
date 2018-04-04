@@ -6,7 +6,7 @@ The mod SDK currently supports generating installers for Windows and macOS only.
 ## Preparation
 
 There are a few prerequisites that much be fulfilled before installers can be created:
-1.  If you have enabled `INCLUDE_DEFAULT_MODS` setting in your `mod.config` or `user.config` then you must remove any remaining implicit dependencies on the default OpenRA mods and disable the setting.  The default mods are not packaged inside your installers, and so any files that you require from them must be explicitly copied into your mod.
+1.  If you have enabled `INCLUDE_DEFAULT_MODS` setting in your `mod.config` or `user.config` then you must turn it off.  This means copying any files that you depend on from the default mods into your SDK mods directory and removing the $mod references from your mod.yaml.
 2. Read through and update the Packaging settings in your `mod.config`.  These settings define how your mod integrates with the target operating system after installation.
 3. Replace the Example Mod placeholder artwork with your own mod specific versions.  Right now these include:
 
@@ -14,7 +14,7 @@ There are a few prerequisites that much be fulfilled before installers can be cr
 | ------------------------------ | ---------------------------------------- | ------------------------------- |
 | packaging/windows/mod.ico      | Desktop/Start Menu/etc icon for Windows. | Create a multi-resolution icon for best compatibility with modern Windows versions.
 | packaging/osx/mod.icns         | Application icon for macOS.              | Create a multi-resolution icon using `iconutil` on macOS for best compatibility.
-
+| packaging/linux/mod_*.png      | Application icons for Linux.             | Also include a vector `mod_scalable.svg` file for best compatibility with modern Linux versions. |
 4. Follow the [Travis CI Setup Guide](https://github.com/OpenRA/OpenRAModSDK/wiki/Travis-CI) to enable Travis CI integration for your mod.
 5. Identify and fix any errors that are detected by Travis CI for your mod (with `TRAVIS_TEST_MOD` enabled in your `mod.config`).
 6. Enable `TRAVIS_TEST_PACKAGING` in your `mod.config` and identify and fix any errors that are detected during packaging.
