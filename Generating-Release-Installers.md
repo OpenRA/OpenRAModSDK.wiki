@@ -1,6 +1,6 @@
 ___This page contains all the basic information, but could use some polish and simplifications.  Please help us make it more understandable!___
 
-When you are ready to release your project, you can generate installers for your players.  Both NSIS and a "portable" zip file are created for Windows; a standard portable .app file is created for macOS, and a portable [AppImage](https://appimage.org/) is created for wide Linux support.
+When you are ready to release your project, you can generate installers for your players.  A standard NSIS installer package plus a "portable" zip file is created for Windows; a standard portable .app file is created for macOS, and a portable [AppImage](https://appimage.org/) is created for wide Linux support.
 
 ## Preparation
 
