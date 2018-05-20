@@ -1,6 +1,6 @@
 | :bangbang: Attention :bangbang: |
 | --------------------- |
-|  The instructions on this page refer to features that will not be available until the next<br />official OpenRA playtest. We recommend that you wait for this to be publicly available<br />before attempting to update your mod. |
+|  The instructions on this page refer to features that will not be available until the next official<br />OpenRA playtest. We recommend that you wait for this to be publicly available before<br />attempting to update your mod. |
 
 Building your mod against the Mod SDK ensures that new OpenRA releases will not break your mod – your project maintains its own version of the game engine, and you are free to update it (or not) on your own schedule.
 
@@ -14,7 +14,7 @@ Follow the steps below if you want to update your mod to take advantage of the f
 
 | :warning: Warning :warning: |
 | --------------------- |
-|  If your mod contains custom C# code, API or trait changes may prevent your mod DLL from compiling.<br />Consult the [Changelog](https://github.com/OpenRA/OpenRA/wiki/Changelog), [Update Notes](#update-notes), and [engine source code](https://github.com/OpenRA/OpenRA) to identify what changed,<br />then adapt your custom code to work with the new version. |
+|  If your mod contains custom C# code, API or trait changes may prevent your mod DLL from<br />compiling. Consult the [Changelog](https://github.com/OpenRA/OpenRA/wiki/Changelog), [Update Notes](#update-notes), and [engine source code](https://github.com/OpenRA/OpenRA) to identify<br />what changed, then adapt your custom code to work with the new version. |
 
 5. Read the [Update Notes](#update-notes) below for the engine version that you are updating to (and any versions you may have skipped in between).  These instructions will describe any manual changes that you must make to your mod files before running the semi-automated updater.
 
