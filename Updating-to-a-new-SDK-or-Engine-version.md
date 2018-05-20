@@ -1,5 +1,5 @@
 | :bangbang: Attention :bangbang: |
-| --------------------- |
+| :---------------------: |
 |  The instructions on this page refer to features that will not be available until the next official<br />OpenRA playtest. We recommend that you wait for this to be publicly available before<br />attempting to update your mod. |
 
 Building your mod against the Mod SDK ensures that new OpenRA releases will not break your mod – your project maintains its own version of the game engine, and you are free to update it (or not) on your own schedule.
@@ -13,19 +13,82 @@ Follow the steps below if you want to update your mod to take advantage of the f
 4. Run `make` / `make.cmd` to fetch and compile the new engine version.<br /><br />
 
 | :warning: Warning :warning: |
-| --------------------- |
+| :---------------------: |
 |  If your mod contains custom C# code, API or trait changes may prevent your mod DLL from<br />compiling. Consult the [Changelog](https://github.com/OpenRA/OpenRA/wiki/Changelog), [Update Notes](#update-notes), and [engine source code](https://github.com/OpenRA/OpenRA) to identify<br />what changed, then adapt your custom code to work with the new version. |
 
 5. Read the [Update Notes](#update-notes) below for the engine version that you are updating to (and any versions you may have skipped in between).  These instructions will describe any manual changes that you must make to your mod files before running the semi-automated updater.
 
 | :warning: Warning :warning: |
-| --------------------- |
+| :---------------------: |
 |  Also read the [Changelog](https://github.com/OpenRA/OpenRA/wiki/Changelog) for the engine release, paying close attention to<br/>any warnings or instructions in the "Engine" and/or "Modding" sections |
 
-6. Run the `utility` script (`utility.cmd` on Windows, `utility.sh` on macOS/Linux) with the `--update-mod` command.
+6. Run the `utility` script (`utility.cmd` on Windows, `utility.sh` on macOS/Linux) with the `--update-mod` command.  This will output a list of **Update Paths**, for example:
+```
+$ ./utility.sh --update-mod
+--update-mod SOURCE [--detailed] [--apply] [--skip-maps]
+Valid sources are:
+   Update Paths:
+      release-20171014
+      release-20180218
+      release-20180307
+   Individual Rules:
+      ... (more lines omitted) ...
+```
+If this list does not include your previous `ENGINE_VERSION` then you may be trying to update over too many versions in one step.  If this is the case, try updating to an older intermediate release first.  If you are basing your mod on a custom engine version or OpenRA's bleed branch then you will need to apply the appropriate **Individual Rules** one by one (and we assume you already know how to do this).
 
- in your mod project, and then
-Use `OpenRA.Utility.exe`'s `--upgrade-mod` command to automatically update your mod rules for most of the changes in the new engine.  Pay close attention to any error messages, you may need to manually change some of your rules before or after the utility successfully completes.
+Run the `--upgrade-mod` command again, now specifying your previous `ENGINE_VERSION` to see a list of the semi-automated update rules that will be applied.  Include the `--detailed` flag if you want to see more information.  For example:
+```
+$ ./utility.sh --update-mod release-20180307 --detailed
+Found 13 API changes:
+  * RemoveTerrainTypeIsWaterFlag: Remove TerrainType IsWater flag
+     The IsWater flag on terrain type definitions has been unused for some time.
+     This flag has now been removed from the tileset yaml.
+
+  * DefineSquadExcludeHarvester: Add harvesters to ExcludeFromSquads
+     HackyAI no longer automatically excludes actors with Harvester trait from attack squads.
+     They need to be explicitly added to ExcludeFromSquads. HackyAI instances are listed for inspection.
+
+  ... (more lines omitted) ...
+```
+
+Read through the details, and if you are happy with them you can apply them by running the command again with the `--apply flag`.  When prompted, press **y** to confirm:
+```
+$ ./utility.sh --update-mod release-20180307 --apply
+WARNING: This command will automatically rewrite your mod rules.
+
+We strongly recommend that you have a backup of your mod rules, and 
+for best results, to use a Git client to review the line-by-line 
+changes and discard any unwanted side effects.
+
+Press y to continue, or any other key to cancel: y
+
+RemoveTerrainTypeIsWaterFlag: Remove TerrainType IsWater flag
+   Updating mod... COMPLETE
+   Updating system maps... COMPLETE
+
+DefineSquadExcludeHarvester: Add harvesters to ExcludeFromSquads
+   Updating mod... COMPLETE
+   Updating system maps... COMPLETE
+
+... (more lines omitted) ...
+
+AddEditorPlayer: Add EditorPlayer
+   Updating mod... COMPLETE
+   Updating system maps... COMPLETE
+   Manual changes are required to complete this update:
+    * The map editor now requires an EditorPlayer actor.
+      Please add an EditorPlayer with the traits AlwaysVisible and Shroud to player.yaml
+      (or a different rules yaml file of your choice).
+
+... (more lines omitted) ...
+```
+
+The utility will run through each rule in turn and update your mod yaml.  Some of the rules require manual changes, which are described in the command output.  For convenience, this output is also written to an `update.log` file in your mod directory.  Follow these instructions to complete the update to the new engine version.
 
 
 #### Update Notes
+
+Please consult the following pages for instructions that must be manually followed before running the semi-automated yaml updater (step 6 above):
+
+* [Release 20171014 to 20180218 / 20180307]()
+* [Release 20180218 / 20180307 to &lt;next release&gt;]()
