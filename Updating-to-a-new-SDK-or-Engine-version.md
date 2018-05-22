@@ -51,7 +51,7 @@ Found 13 API changes:
   ... (more lines omitted) ...
 ```
 
-Read through the details, and if you are happy with them you can apply them by running the command again with the `--apply flag`.  When prompted, press **y** to confirm:
+Read through the details, and if you are happy with them you can apply them by running the command again with the `--apply` flag.  When prompted, press **y** to confirm:
 ```
 $ ./utility.sh --update-mod release-20180307 --apply
 WARNING: This command will automatically rewrite your mod rules.
