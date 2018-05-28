@@ -86,7 +86,7 @@ AddEditorPlayer: Add EditorPlayer
 The utility will run through each rule in turn and update your mod yaml.  Some of the rules require manual changes, which are described in the command output.  For convenience, this output is also written to an `update.log` file in your mod directory.  Follow these instructions to complete the update to the new engine version.
 
 
-#### Update Notes
+### Update Notes
 
 Please consult the following pages for instructions that must be manually followed before running the semi-automated yaml updater (step 6 above):
 
