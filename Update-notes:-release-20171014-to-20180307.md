@@ -5,7 +5,7 @@ Some of these changes will require manual actions on your part before you can ru
 
 Hotkeys are no longer hardcoded in the game engine, and are now defined by individual mods through yaml.
 
-You must add a new `Hotkeys` section to your mod.yaml.  This section lists the hotkey definition files that should be loaded.  Most of the common hotkeys are defined in the `mods/common/hotkeys` directory, so you only need to define new keys for special features that you have added in your mod.
+You must add a new `Hotkeys` section to your mod.yaml.  We recommend copying the definitions from one of the default mods.
 
 Refer to the default mod's mod.yaml definitions for examples, and more detail is available in the following PRs: [#13706](https://github.com/OpenRA/OpenRA/pull/13706), [#13711](https://github.com/OpenRA/OpenRA/pull/13711), [#13781](https://github.com/OpenRA/OpenRA/pull/13781), [#13966](https://github.com/OpenRA/OpenRA/pull/13966), [#13974](https://github.com/OpenRA/OpenRA/pull/13974), [#14379](https://github.com/OpenRA/OpenRA/pull/14379), [#14779](https://github.com/OpenRA/OpenRA/pull/14779).
 
