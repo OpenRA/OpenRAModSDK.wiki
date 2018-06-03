@@ -73,12 +73,12 @@ Packages:
  		Offset: 0, 2
 ```
 
+These changes *must* be made before attempting to run the semi-automated rule updater.
+
 ## Shp(TD) automatic MouseBounds changes.
 
 The Shp(TD) format loader now trims empty space from frames.  This changes the automatic bounds that are calculated by the `Interactable` or `Selectable` traits for your units mouse area and selection rectangle.
 If your mod uses Shp(TD) for actor artwork then you may wish to define custom `Bounds` on the `Selectable` or `Interactable` traits to restore the previous selection rectangles [see [#15198](https://github.com/OpenRA/OpenRA/pull/15198) for examples].
-
-These changes *must* be made before attempting to run the semi-automated rule updater.
 
 ## EditorPlayer actor.
 
