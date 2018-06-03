@@ -1,4 +1,4 @@
-The following compatibility changes have been made between release-20180307 and &lt;next release&gt;.
+The following compatibility changes have been made between release-20171014 and release-20180218/release-20180307.
 Some of these changes will require manual actions on your part before you can run the [semi-automated mod updater](https://github.com/OpenRA/OpenRAModSDK/wiki/Updating-to-a-new-SDK-or-Engine-version).
 
 ## New Hotkey definitions
