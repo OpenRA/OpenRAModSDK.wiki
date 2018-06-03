@@ -90,5 +90,5 @@ The utility will run through each rule in turn and update your mod yaml.  Some o
 
 Please consult the following pages for instructions that must be manually followed before running the semi-automated yaml updater (step 6 above):
 
-* [Release 20171014 to 20180218 / 20180307]()
+* [Release 20171014 to 20180218 / 20180307](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes:-release-20171014-to-20180307)
 * [Release 20180218 / 20180307 to &lt;next release&gt;](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes:-release-20180307-to-next-release)
