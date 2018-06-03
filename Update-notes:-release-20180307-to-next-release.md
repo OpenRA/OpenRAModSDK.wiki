@@ -1,5 +1,5 @@
 The following compatibility changes have been made between release-20180307 and &lt;next release&gt;.
-Please follow the instructions below *before* attempting to run the semi-automated mod updater.
+Some of these changes will require manual actions on your part before you can run the semi-automated mod updater.
 
 ## ColorValidator pre-set color choices
 The `ColorValidator` definition in mod.yaml now accepts a `TeamColorPresets` definition.  The color picker preset list will be empty if this is not defined [see [#14853](https://github.com/OpenRA/OpenRA/pull/14853)].
@@ -73,3 +73,9 @@ Packages:
  		Offset: 0, 2
 ```
 
+## Shp(TD) automatic MouseBounds changes.
+
+The Shp(TD) format loader now trims empty space from frames.  This changes the automatic bounds that are calculated by the `Interactable` or `Selectable` traits for your units mouse area and selection rectangle.
+If your mod uses Shp(TD) for actor artwork then you may wish to define custom `Bounds` on the `Selectable` or `Interactable` traits to restore the previous selection rectangles [see [#15198](https://github.com/OpenRA/OpenRA/pull/15198) for examples].
+
+These changes *must* be made before attempting to run the semi-automated rule updater.
