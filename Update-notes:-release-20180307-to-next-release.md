@@ -79,3 +79,8 @@ The Shp(TD) format loader now trims empty space from frames.  This changes the a
 If your mod uses Shp(TD) for actor artwork then you may wish to define custom `Bounds` on the `Selectable` or `Interactable` traits to restore the previous selection rectangles [see [#15198](https://github.com/OpenRA/OpenRA/pull/15198) for examples].
 
 These changes *must* be made before attempting to run the semi-automated rule updater.
+
+## EditorPlayer actor.
+
+The map editor now requires an `EditorPlayer` actor that has the traits `AlwaysVisible` and `Shroud`.
+You must add manually define this actor in your `player.yaml` (or a different rule file of your choice).
