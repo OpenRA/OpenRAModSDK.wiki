@@ -24,13 +24,48 @@ The following steps outline how to create a mod based on Red Alert, with files f
    * In the `Rules` section add a line `ratc|rules.yaml`.  This tells the game what file to load your custom rule overrides from.
    * In the `Weapons` section add a line `ratc|weapons.yaml`.  This tells the game what file to load your custom rule overrides from.
    * In the `ModContent` section update the mod title defined in `InstallPromptMessage`.
+   * Define a new `ModCredits` section at the bottom of the file:
+   ```
+   ModCredits:
+   	ModCreditsFile: ratc|credits.txt
+   	ModTabTitle: Tesla Coil Example
+   ```
+   This enables a special tab in the OpenRA credits menu for your mod acknowledgements.
 5. Open `mod.config` with a text editor and make the following changes:
    * In the *Core Configuration* section:
       * Change the `MOD_ID` value to `"ratc"`
    * In the *Packaging* section:
       * Change the `PACKAGING_COPY_ENGINE_FILES` value to `"./mods/modcontent ./mods/ra"`. This tells the SDK packaging script to copy the Content Installer and Red Alert mod files when packaging your mod for release.
       * Real mods should also change `PACKAGING_INSTALLER_NAME`, `PACKAGING_WEBSITE_URL`, `PACKAGING_AUTHORS`, `PACKAGING_WINDOWS_LAUNCHER_NAME`, `PACKAGING_WINDOWS_INSTALL_DIR_NAME`, `PACKAGING_WINDOWS_REGISTRY_KEY` to appropriate values for your mod.
-6. TODO: Explain customizations.
+6. Create a new text file `mods/ratc/credits.txt` and put your name or anything else you wish to show in the credits menu.
+7. Create a new text file `mods/ratc/weapons.yaml` and paste the following yaml definition:
+   ```
+   TeslaLaser:
+   	ReloadDelay: 40
+   	Range: 7c512
+   	Report: tesla1.aud
+   	Projectile: LaserZap
+      		Width: 85
+      		HitAnim: burn-m
+   		ZOffset: 2047
+   	Warhead@1Dam: SpreadDamage
+   		Spread: 42
+   		Damage: 36000
+   		DamageTypes: Prone50Percent, TriggerProne, FireDeath
+   	Warhead@2Smu: LeaveSmudge
+   		SmudgeType: Scorch
+   		InvalidTargets: Vehicle, Structure, Wall, Trees, Husk
+   ```
+   to define the new laser weapon that the Tesla Coil will fire.
+8. Create a new text file `mods/ratc/rules.yaml` and paste the following yaml definition:
+   ```
+   TSLA:
+   	Armament:
+   		Weapon: TeslaLaser
+   ```
+   to override the Tesla Coil weapon.
+9. Run the `make` script to rebuild the mod, and then run it again with the `test` argument to check for errors in your definitions.
+10. Try the changes in-game by running the `launch-game` script.  The Telsa Coil should now fire lasers!
 
 ### Creating a stand-alone mod
 
