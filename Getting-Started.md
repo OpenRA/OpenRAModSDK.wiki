@@ -13,7 +13,24 @@ The simplest type of OpenRA mod inherits an already existing mod, and then chang
 
 We strongly recommend that all projects which want to customize the default Red Alert, Tiberian Dawn, Dune 2000, or Tiberian Sun mods follow this approach rather than creating a stand alone mod.  This minimizes the amount of work that you will need to do when [updating your mod to a new engine release](https://github.com/OpenRA/OpenRAModSDK/wiki/Updating-to-a-new-SDK-or-Engine-version), as you will only need to update your custom overrides.
 
-* TODO: Explain all the steps.
+The following steps outline how to create a mod based on Red Alert, with files for overriding the mod rules and weapons.  This is illustrated with an example `ratc` mod that makes Tesla Coils fire lasers.  Adapt as necessary for your own purposes.
+
+1. Download and extract a copy of the SDK template and follow the instructions above to build and test the `example` mod.
+2. Delete the `mods/example`, `OpenRA.Mods.Example` directories and the `ExampleMod.sln` file.
+3. Create a new directory `mods/ratc` for your new mod files and copy `mod.yaml` and `icon.png` from `engine/mods/ra` to this new directory.
+4. Open `mods/ratc/mod.yaml` with a text editor and make the following changes:
+   * In the `Metadata` section change `Title` to `Red Alert (Tesla Coil Example)` in the metadata section.  Real mods should also change the `Website` and `WebIcon32` definitions to your mod website and mod icon.  `icon.png` in the mod directory should also be changed to match the file served by `WebIcon32`.
+   * In the `Packaging` section add a line `$ratc: ratc`. This tells the game that any file paths prefixed with `ratc|` refer to files in your mod directory.  See the [Mod Manifest](https://github.com/OpenRA/OpenRA/wiki/Mod-manifest) wiki page for more details.
+   * In the `Rules` section add a line `ratc|rules.yaml`.  This tells the game what file to load your custom rule overrides from.
+   * In the `Weapons` section add a line `ratc|weapons.yaml`.  This tells the game what file to load your custom rule overrides from.
+   * In the `ModContent` section update the mod title defined in `InstallPromptMessage`.
+5. Open `mod.config` with a text editor and make the following changes:
+   * In the *Core Configuration* section:
+      * Change the `MOD_ID` value to `"ratc"`
+   * In the *Packaging* section:
+      * Change the `PACKAGING_COPY_ENGINE_FILES` value to `"./mods/modcontent ./mods/ra"`. This tells the SDK packaging script to copy the Content Installer and Red Alert mod files when packaging your mod for release.
+      * Real mods should also change `PACKAGING_INSTALLER_NAME`, `PACKAGING_WEBSITE_URL`, `PACKAGING_AUTHORS`, `PACKAGING_WINDOWS_LAUNCHER_NAME`, `PACKAGING_WINDOWS_INSTALL_DIR_NAME`, `PACKAGING_WINDOWS_REGISTRY_KEY` to appropriate values for your mod.
+6. TODO: Explain customizations.
 
 ### Creating a stand-alone mod
 
