@@ -39,7 +39,7 @@ If this list does not include your previous `ENGINE_VERSION` then you may be try
 Run the `--upgrade-mod` command again, now specifying your previous `ENGINE_VERSION` to see a list of the semi-automated update rules that will be applied.  Include the `--detailed` flag if you want to see more information.  For example:
 ```
 $ ./utility.sh --update-mod release-20180307 --detailed
-Found 13 API changes:
+Found 16 API changes:
   * RemoveTerrainTypeIsWaterFlag: Remove TerrainType IsWater flag
      The IsWater flag on terrain type definitions has been unused for some time.
      This flag has now been removed from the tileset yaml.
