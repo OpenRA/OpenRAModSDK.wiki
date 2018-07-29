@@ -1,7 +1,3 @@
-| :bangbang: Attention :bangbang: |
-| :---------------------: |
-|  The instructions on this page refer to features that will not be available until the next official<br />OpenRA playtest. We recommend that you wait for this to be publicly available before<br />attempting to update your mod. |
-
 Building your mod against the Mod SDK ensures that new OpenRA releases will not break your mod – your project maintains its own version of the game engine, and you are free to update it (or not) on your own schedule.
 
 The Mod SDK template will be updated periodically to target newer OpenRA engine versions or add new features.
