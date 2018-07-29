@@ -1,7 +1,3 @@
-| :bangbang: Attention :bangbang: |
-| :---------------------: |
-|  The instructions on this page refer to features that will not be available until the next official<br />OpenRA playtest. Refer to the [original version of this page](https://github.com/OpenRA/OpenRAModSDK/wiki/Getting-Started/442d33e4e50dca7f3607dc17cd94158df2dd727b) for instructions on the current release. |
-
 The OpenRA Mod SDK includes an `example` mod that demonstrates the environment.  As a first step, you should try building and running this mod to make sure that everything is working before you change anything to suit your mod.
 1. Download the latest version of the SDK from the [Releases page](https://github.com/OpenRA/OpenRAModSDK/releases) or using your git client.  We recommend that you always use the latest tagged release, as the master branch may have incomplete or insufficiently tested changes.
 2. Compile the example mod.  If you are on Windows then double click `make.cmd` and then type `all` when you are presented with the list of commands.  If you are on macOS or Linux then open terminal in the root of the SDK directory and then run `make`.
