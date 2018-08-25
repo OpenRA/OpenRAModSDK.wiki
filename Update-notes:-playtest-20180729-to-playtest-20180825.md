@@ -1,5 +1,5 @@
 The following compatibility changes have been made between release-20180729 and playtest-20180825.
-Some of these changes will require manual actions on your part before you can run the [semi-automated mod updater](https://github.com/OpenRA/OpenRAModSDK/wiki/Updating-to-a-new-SDK-or-Engine-version).
+The mod rules remain compatible, so you do not need to run the [semi-automated mod updater](https://github.com/OpenRA/OpenRAModSDK/wiki/Updating-to-a-new-SDK-or-Engine-version).
 
 ## Chrome changes for player authentication
 Some further changes were made to the player profile UI:
