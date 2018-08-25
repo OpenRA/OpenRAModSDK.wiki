@@ -88,3 +88,4 @@ Please consult the following pages for instructions that must be manually follow
 
 * [Release 20171014 to 20180218 / 20180307](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes:-release-20171014-to-20180307)
 * [Release 20180218 / 20180307 to Playtest 20180729](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes:-release-20180307-to-playtest-20180729)
+* [Playtest 20180729 to Playtest 20180825](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes:-playtest-20180729-to-playtest-20180825)
