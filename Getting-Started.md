@@ -1,5 +1,5 @@
 The OpenRA Mod SDK includes an `example` mod that demonstrates the environment.  As a first step, you should try building and running this mod to make sure that everything is working before you change anything to suit your mod.
-1. Download the latest version of the SDK from the [Releases page](https://github.com/OpenRA/OpenRAModSDK/releases) or using your git client.  We recommend that you always use the latest tagged release, as the master branch may have incomplete or insufficiently tested changes.
+1. Download the source code of the latest version of the SDK from the [Releases page](https://github.com/OpenRA/OpenRAModSDK/releases) or using your git client.  We recommend that you always use the latest tagged release, as the master branch may have incomplete or insufficiently tested changes.
 2. Compile the example mod.  If you are on Windows then double click `make.cmd` and then type `all` when you are presented with the list of commands.  If you are on macOS or Linux then open terminal in the root of the SDK directory and then run `make`.
 3. Run the example mod.  If you are on Windows then double click `launch-game.cmd`.  If you are on macOS or Linux then open terminal in the root of the SDK directory and then run `./launch-game.sh`.  The example mod should show a grey "Quit" button on a black screen.
 
