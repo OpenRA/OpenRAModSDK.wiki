@@ -5,3 +5,4 @@ TODO:
 * [#15652](https://github.com/OpenRA/OpenRA/pull/15652)
 * [#15669](https://github.com/OpenRA/OpenRA/pull/15669)
 * [#15676](https://github.com/OpenRA/OpenRA/pull/15676)
+* [#15551](https://github.com/OpenRA/OpenRA/pull/15551)
