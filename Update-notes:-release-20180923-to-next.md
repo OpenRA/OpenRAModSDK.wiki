@@ -1,6 +1,10 @@
 The following compatibility changes have been made between release-20180923 and &lt;next release&gt;.
 Some of these changes will require manual actions on your part before you can run the [semi-automated mod updater](https://github.com/OpenRA/OpenRAModSDK/wiki/Updating-to-a-new-SDK-or-Engine-version).
 
+### Manual chrome yaml adjustments
+
+- [#15595](https://github.com/OpenRA/OpenRA/pull/15595): Review this [diff](https://github.com/OpenRA/OpenRA/pull/15595/files#diff-1756099646b548b8f0ff81da2128e71a). The child `Label@LABEL_CHATTYPE` of `TextField@CHAT_TEXTFIELD` in `lobby.yaml` was replaced by an own `Button@CHAT_MODE`.
+
 TODO:
 * [#15652](https://github.com/OpenRA/OpenRA/pull/15652)
 * [#15669](https://github.com/OpenRA/OpenRA/pull/15669)
