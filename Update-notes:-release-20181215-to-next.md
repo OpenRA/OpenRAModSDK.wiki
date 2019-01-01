@@ -11,7 +11,6 @@ TODO:
 * [#15676](https://github.com/OpenRA/OpenRA/pull/15676)
 * [#15551](https://github.com/OpenRA/OpenRA/pull/15551)
 * [#15942](https://github.com/OpenRA/OpenRA/pull/15942)
-* [#15595](https://github.com/OpenRA/OpenRA/pull/15595)
 * [#14875](https://github.com/OpenRA/OpenRA/pull/14875)
 * [#15357](https://github.com/OpenRA/OpenRA/pull/15357)
 * Editor actor panel: [#15551](https://github.com/OpenRA/OpenRA/pull/15551), [#15881](https://github.com/OpenRA/OpenRA/pull/15881)
