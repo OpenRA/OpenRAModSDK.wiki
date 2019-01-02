@@ -14,3 +14,5 @@ TODO:
 * [#14875](https://github.com/OpenRA/OpenRA/pull/14875)
 * [#15357](https://github.com/OpenRA/OpenRA/pull/15357)
 * Editor actor panel: [#15551](https://github.com/OpenRA/OpenRA/pull/15551), [#15881](https://github.com/OpenRA/OpenRA/pull/15881)
+* [#15390](https://github.com/OpenRA/OpenRA/pull/15390): `ChatLineSound` / `ClickSound` / `ClickDisabledSound` to metrics.yaml
+* [#15652](https://github.com/OpenRA/OpenRA/pull/15652): `Palettes` section removed from cursors.yaml, now references palettes defined on the world.
