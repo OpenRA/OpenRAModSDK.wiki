@@ -92,3 +92,4 @@ Please consult the following pages for instructions that must be manually follow
 * Playtest 20180825 to Release 20180923 &mdash; No changes required
 * Release 20180923 to Release 20181215 &mdash; No changes required
 * [Release 20181215 to Playtest 20190106](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes:-release-20181215-to-playtest-20190106)
+* [Playtest 20190106 to Next Playtest](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes:-playtest-20190106-to-playtest-next)
