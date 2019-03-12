@@ -87,9 +87,5 @@ The utility will run through each rule in turn and update your mod yaml.  Some o
 Please consult the following pages for instructions that must be manually followed before running the semi-automated yaml updater (step 6 above):
 
 * [Release 20171014 to 20180218 / 20180307](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes:-release-20171014-to-20180307)
-* [Release 20180218 / 20180307 to Playtest 20180729](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes:-release-20180307-to-playtest-20180729)
-* [Playtest 20180729 to Playtest 20180825](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes:-playtest-20180729-to-playtest-20180825)
-* Playtest 20180825 to Release 20180923 &mdash; No changes required
-* Release 20180923 to Release 20181215 &mdash; No changes required
-* [Release 20181215 to Playtest 20190106](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes:-release-20181215-to-playtest-20190106)
-* [Playtest 20190106 to Next Playtest](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes:-playtest-20190106-to-playtest-next)
+* [Release 20180218 / 20180307 to Release 20180923 / 20181215](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes%3A-release-20180307-to-release-20180923)
+* [Release 20181215 to Next Release](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes:-release-20181215-to-release-next)
