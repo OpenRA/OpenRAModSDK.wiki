@@ -5,6 +5,8 @@ Some of these changes will require manual actions on your part before you can ru
 | :---------------------: |
 |  The content of this page is incomplete. The following PRs contain changes that should be mentioned on this page - please review these and update your mod as required. |
 
+## Release 20181215 to Playtest 20190106
+
 ### Manual chrome yaml adjustments
 
 - [#15595](https://github.com/OpenRA/OpenRA/pull/15595): Review this [diff](https://github.com/OpenRA/OpenRA/pull/15595/files#diff-1756099646b548b8f0ff81da2128e71a). The child `Label@LABEL_CHATTYPE` of `TextField@CHAT_TEXTFIELD` in `lobby.yaml` was replaced by an own `Button@CHAT_MODE`.
@@ -18,3 +20,13 @@ Some of these changes will require manual actions on your part before you can ru
 - Editor actor panel: [#15551](https://github.com/OpenRA/OpenRA/pull/15551), [#15881](https://github.com/OpenRA/OpenRA/pull/15881)
 - [#15390](https://github.com/OpenRA/OpenRA/pull/15390): `ChatLineSound` / `ClickSound` / `ClickDisabledSound` to metrics.yaml
 - [#15652](https://github.com/OpenRA/OpenRA/pull/15652): `Palettes` section removed from cursors.yaml, now references palettes defined on the world.
+
+## Playtest 20190106 to Playtest 20190209 / Release <next>
+
+### Mission browser group definitions
+
+The named categories in the singleplayer mission browsers now only list maps that are shipped directly with the mod (custom missions will be listed in the "Missions" category), and are now listed using the oramap/directory name instead of a file path (e.g. `nod01` instead of `./mods/cnc/maps/nod01`).
+
+If your mod defines missions, you will need to manually update the mission paths to restore the groupings.
+
+See [#16041](https://github.com/OpenRA/OpenRA/pull/16041) for more details.
