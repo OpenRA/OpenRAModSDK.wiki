@@ -1,13 +1,12 @@
 The following compatibility changes have been made between release-20181215 and playtest-20190106.
 Some of these changes will require manual actions on your part before you can run the [semi-automated mod updater](https://github.com/OpenRA/OpenRAModSDK/wiki/Updating-to-a-new-SDK-or-Engine-version).
 
-| :warning: Warning :warning: |
-| :---------------------: |
-|  The content of this page is incomplete. The following PRs contain changes that should be mentioned on this page - please review these and update your mod as required. |
-
 ## Release 20181215 to Playtest 20190106
 
 ### Manual chrome yaml adjustments
+
+The following changes are only required if you have customized your mod chrome definitions.
+If you inherit your chrome definitions (including metrics.yaml) from another mod then you will not need to follow these.
 
 - [#15595](https://github.com/OpenRA/OpenRA/pull/15595): The team/all chat selector in the lobby was changed. Review this [diff](https://github.com/OpenRA/OpenRA/pull/15595/files#diff-1756099646b548b8f0ff81da2128e71a). The child `Label@LABEL_CHATTYPE` of `TextField@CHAT_TEXTFIELD` in `lobby.yaml` was replaced by an own `Button@CHAT_MODE`.
 - [#15652](https://github.com/OpenRA/OpenRA/pull/15652): Cursor palettes were generalized to allow mod-defined formats. See this [diff](https://github.com/OpenRA/OpenRA/pull/15652/files#diff-9eb81b6463a666ad692c71f5eaa4181a). `Palettes:` was removed from `cursors.yaml`, and cursor palettes are now defined by adding `CursorPalette: true` to a normal palette defined in `palettes.yaml`.
