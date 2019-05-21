@@ -15,3 +15,7 @@ A number of UI changes are required to support the new game save feature. See [#
 * New audio notifications `GameLoaded` and `GameSaved` have been added.
 * A new `LOAD_BUTTON` has been added to `mainmenu.yaml`.
 * A new `GameSaveViewportManager` trait has been added to the `Player` actor.
+
+### Other UI changes
+
+* TODO: [#16442](https://github.com/OpenRA/OpenRA/pull/16442)
