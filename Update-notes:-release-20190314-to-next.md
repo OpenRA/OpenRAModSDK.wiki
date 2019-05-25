@@ -19,3 +19,4 @@ A number of UI changes are required to support the new game save feature. See [#
 ### Other UI changes
 
 * TODO: [#16442](https://github.com/OpenRA/OpenRA/pull/16442)
+* TODO: [#16592](https://github.com/OpenRA/OpenRA/pull/16592)
