@@ -21,3 +21,6 @@ A number of UI changes are required to support the new game save feature. See [#
 * TODO: [#16442](https://github.com/OpenRA/OpenRA/pull/16442)
 * TODO: [#16592](https://github.com/OpenRA/OpenRA/pull/16592)
 * TODO: [#16547](https://github.com/OpenRA/OpenRA/pull/16547)
+
+### Manual rules adjustments
+- [#16547](https://github.com/OpenRA/OpenRA/pull/16547): Add the `Selection:` trait to your `world` actor.
