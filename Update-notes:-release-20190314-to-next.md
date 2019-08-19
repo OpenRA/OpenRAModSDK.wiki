@@ -5,22 +5,30 @@ Some of these changes will require manual actions on your part before you can ru
 
 ## Release 20190314 to [next playtest]
 
-### Game saves
+### UI Changes
 
-A number of UI changes are required to support the new game save feature. See [#16411](https://github.com/OpenRA/OpenRA/pull/16411) for full details.
+If your mod inherits its UI, `chrome.yaml`, and hotkeys from one of the default mods then you just need to make the following changes:
 
-* New chrome files `gamesave-browser.yaml` and `gamesave-loading.yaml` define new UI elements for the savegame browser and load screen.
-* New UI definitions for `logos` and `loadscreen-stripe` are defined in `chrome.yaml`.
-* `ingame-menu.yaml` has been rewritten to support dynamic menus.
-* New audio notifications `GameLoaded` and `GameSaved` have been added.
-* A new `LOAD_BUTTON` has been added to `mainmenu.yaml`.
-* A new `GameSaveViewportManager` trait has been added to the `Player` actor.
+* Add `gamesave-loading.yaml` and `ingame-debuginfo.yaml` to the `ChromeLayout` section of `mod.yaml`.
+* If your mod is based on TD, remove `ingame-observerstats.yaml` from the `ChromeLayout` section of `mod.yaml`.
+* Define `Ascender` values for each font defined in the `Fonts` section of `mod.yaml`
+* Define `GameSaved` and `GameLoaded` notifications in your audio `notifications.yaml`.
 
-### Other UI changes
+Refer to the default OpenRA mod (RA/TD/D2k/TS) files for more details.
 
-* TODO: [#16442](https://github.com/OpenRA/OpenRA/pull/16442)
-* TODO: [#16592](https://github.com/OpenRA/OpenRA/pull/16592)
-* TODO: [#16547](https://github.com/OpenRA/OpenRA/pull/16547)
+If your mod defines or overrides the default UI, you must refer to the folllowing PRs and apply the appropriate changes to your UI files:
+* Re-defined the way vertical alignment works for text labels. [[#16592](https://github.com/OpenRA/OpenRA/pull/16592)]
+* Added support for loading and saving missions/skirmish games. [[#16411](https://github.com/OpenRA/OpenRA/pull/16411)]
+* Added new spectator UI. [[#16406](https://github.com/OpenRA/OpenRA/pull/16406), [#16562](https://github.com/OpenRA/OpenRA/pull/16562), [#16702](https://github.com/OpenRA/OpenRA/pull/16702)]
+* Added new Hotkey mapping UI to the settings menu. [[#16552](https://github.com/OpenRA/OpenRA/pull/16552), [#16816](https://github.com/OpenRA/OpenRA/pull/16816)]
+* Completely overhauled TD side and command bar UI. [[#16359](https://github.com/OpenRA/OpenRA/pull/16359), [#16644](https://github.com/OpenRA/OpenRA/pull/16644)]
+* Adjusted Command Bar tooltips to account for removal of the "Alternate Transport" modifier key. [[#16607](https://github.com/OpenRA/OpenRA/pull/16607)]
+* Adjusted Command Bar tooltips to account for new "Force Land" helicopter command. [[#16509](https://github.com/OpenRA/OpenRA/pull/16509)]
+* Defined a new mouse attachment point to support the new directional support power feature. [[#16479](https://github.com/OpenRA/OpenRA/pull/16479)]
+* Added settings option to support new target line options. [[#16893](https://github.com/OpenRA/OpenRA/pull/16893)]
+* Removed obsolete settings option for strict activity checking. [[#16481](https://github.com/OpenRA/OpenRA/pull/16481)]
+* Added new tooltips for several UI components. [[#16590](https://github.com/OpenRA/OpenRA/pull/16590)]
+* Added coordinate display to map editor UI. [[#16442](https://github.com/OpenRA/OpenRA/pull/16442)]
 
 ### Manual rules adjustments
 - [#16547](https://github.com/OpenRA/OpenRA/pull/16547): Add the `Selection:` trait to your `world` actor.
