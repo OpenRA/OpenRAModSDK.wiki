@@ -9,7 +9,7 @@ Some of these changes will require manual actions on your part before you can ru
 
 If your mod inherits its UI, `chrome.yaml`, and hotkeys from one of the default mods then you just need to make the following changes:
 
-* Add `gamesave-loading.yaml` and `ingame-debuginfo.yaml` to the `ChromeLayout` section of `mod.yaml`.
+* Add `gamesave-browser.yaml`, `gamesave-loading.yaml` and `ingame-debuginfo.yaml` to the `ChromeLayout` section of `mod.yaml`.
 * If your mod is based on TD, remove `ingame-observerstats.yaml` from the `ChromeLayout` section of `mod.yaml`.
 * Define `Ascender` values for each font defined in the `Fonts` section of `mod.yaml`
 * Define `GameSaved` and `GameLoaded` notifications in your audio `notifications.yaml`.
@@ -29,6 +29,12 @@ If your mod defines or overrides the default UI, you must refer to the folllowin
 * Removed obsolete settings option for strict activity checking. [[#16481](https://github.com/OpenRA/OpenRA/pull/16481)]
 * Added new tooltips for several UI components. [[#16590](https://github.com/OpenRA/OpenRA/pull/16590)]
 * Added coordinate display to map editor UI. [[#16442](https://github.com/OpenRA/OpenRA/pull/16442)]
+* Added new colour definitions for system UI messages. [[#16355](https://github.com/OpenRA/OpenRA/pull/16355)]
 
 ### Manual rules adjustments
-- [#16547](https://github.com/OpenRA/OpenRA/pull/16547): Add the `Selection:` trait to your `world` actor.
+* Add `GameSaveViewportManager` to the `Player` actor to support game save/load. [[#16411](https://github.com/OpenRA/OpenRA/pull/16411)]
+* Add `TimeLimitManager` to the `World` actor to enable the "Time Limit" lobby option and Lua APIs for scripted maps. [[#16317](https://github.com/OpenRA/OpenRA/pull/16317)]
+* Define `DisplayOrder` on `*ProductionQueue` definitions to specify display order in the new spectator UI. [[#16589](https://github.com/OpenRA/OpenRA/pull/16589)]
+* Add the `ActorPreviewPlaceBuildingPreview` trait to your default `^Building` definition to restore the building placement preview artwork. [[#16553](https://github.com/OpenRA/OpenRA/pull/16553)]
+* Add the `Selection` trait to the `World` actor to support the new selection logic. [#16547](https://github.com/OpenRA/OpenRA/pull/16547): Add the `Selection:` trait to your `world` actor.
+* If you want trees and other actors to appear in your maps you should add the `AppearsOnMapPreview` trait then run the `--refresh-map` utility command on each of your maps. [[#15731](https://github.com/OpenRA/OpenRA/pull/15731)]
