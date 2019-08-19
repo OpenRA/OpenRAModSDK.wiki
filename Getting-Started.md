@@ -1,3 +1,9 @@
+
+| :warning: Warning :warning: |
+| :----------: |
+| This page contains instructions for the work-in-progress next Mod SDK release<br>Please refer to [the previous revision](https://github.com/OpenRA/OpenRAModSDK/wiki/Getting-Started/ebd9513217073a758c4db11a8d34125b13e9aa6d) for the current Mod SDK release. |
+
+
 The OpenRA Mod SDK includes an `example` mod that demonstrates the environment.  As a first step, you should try building and running this mod to make sure that everything is working before you change anything to suit your mod.
 1. Download the source code of the latest version of the SDK from the [Releases page](https://github.com/OpenRA/OpenRAModSDK/releases) or using your git client.  We recommend that you always use the latest tagged release, as the master branch may have incomplete or insufficiently tested changes.
 2. Compile the example mod.  If you are on Windows then double click `make.cmd` and then type `all` when you are presented with the list of commands.  If you are on macOS or Linux then open terminal in the root of the SDK directory and then run `make`.
@@ -12,13 +18,14 @@ We strongly recommend that all projects which want to customize the default Red 
 The following steps outline how to create a mod based on Red Alert, with files for overriding the mod rules and weapons.  This is illustrated with an example `ratc` mod that makes Tesla Coils fire lasers.  Adapt as necessary for your own purposes.
 
 1. Download and extract a copy of the SDK template and follow the instructions above to build and test the `example` mod.
-2. Delete the `mods/example`, `OpenRA.Mods.Example` directories and the `ExampleMod.sln` file.
+2. Delete the `mods/example` and `OpenRA.Mods.Example` directories.
+3. Open `ExampleMod.sln` with a text editor and delete the `Project()` line referring to `OpenRA.Mods.Example` (line 4) and the `EndProject` line immediately after it (line 5).
 3. Create a new directory `mods/ratc` for your new mod files and copy `mod.yaml` and `icon.png` from `engine/mods/ra` to this new directory.
 4. Open `mods/ratc/mod.yaml` with a text editor and make the following changes:
    * In the `Metadata` section change `Title` to `Red Alert (Tesla Coil Example)` in the metadata section.  Real mods should also change the `Website` and `WebIcon32` definitions to your mod website and mod icon.  `icon.png` in the mod directory should also be changed to match the file served by `WebIcon32`.
-   * In the `Packaging` section add a line `$ratc: ratc`. This tells the game that any file paths prefixed with `ratc|` refer to files in your mod directory.  See the [Mod Manifest](https://github.com/OpenRA/OpenRA/wiki/Mod-manifest) wiki page for more details.
-   * In the `Rules` section add a line `ratc|rules.yaml`.  This tells the game what file to load your custom rule overrides from.
-   * In the `Weapons` section add a line `ratc|weapons.yaml`.  This tells the game what file to load your custom rule overrides from.
+   * In the `Packages` section add a line `$ratc: ratc`. This tells the game that any file paths prefixed with `ratc|` refer to files in your mod directory.  See the [Mod Manifest](https://github.com/OpenRA/OpenRA/wiki/Mod-manifest) wiki page for more details. Make sure your editor is configured to use tab indentation, which is the (non-standard for Yaml) default for OpenRA configuration files.
+   * In the `Rules` section add a line `ratc|rules.yaml` at the bottom of the list.  This tells the game what file to load your custom rule overrides from.
+   * In the `Weapons` section add a line `ratc|weapons.yaml` at the bottom of the list.  This tells the game what file to load your custom rule overrides from.
    * In the `ModContent` section update the mod title defined in `InstallPromptMessage`.
    * Define a new `ModCredits` section at the bottom of the file:
    ```
