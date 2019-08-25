@@ -89,4 +89,4 @@ Please consult the following pages for instructions that must be manually follow
 * [Release 20171014 to 20180218 / 20180307](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes:-release-20171014-to-20180307)
 * [Release 20180218 / 20180307 to Release 20180923 / 20181215](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes%3A-release-20180307-to-release-20180923)
 * [Release 20181215 to Release 20190314](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes:-release-20181215-to-release-20190314)
-* [Release 20190314 to Next Release](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes:-release-20190314-to-next)
+* [Release 20190314 to Playtest 20190825](https://github.com/OpenRA/OpenRAModSDK/wiki/Update-notes:-release-20190314-to-playtest-20190825)
