@@ -40,4 +40,4 @@ If your mod defines or overrides the default UI, you must refer to the folllowin
 
 ### Runtime adjustments
 
-* If your mod includes custom C# logic you must remove any references to `System.Drawing`. Replacement types for `Color`, `Rectangle` and `Size` are provided in the `OpenRA.Primitives` namespace.
+* If your mod includes custom C# logic you must remove any references to the `System.Drawing` namespace. Replacement types for `Color`, `Rectangle` and `Size` are provided in the `OpenRA.Primitives` namespace.
