@@ -37,3 +37,7 @@ If your mod defines or overrides the default UI, you must refer to the folllowin
 * Add the `ActorPreviewPlaceBuildingPreview` trait to your default `^Building` definition to restore the building placement preview artwork. [[#16553](https://github.com/OpenRA/OpenRA/pull/16553)]
 * Add the `Selection` trait to the `World` actor to support the new selection logic. [#16547](https://github.com/OpenRA/OpenRA/pull/16547): Add the `Selection:` trait to your `world` actor.
 * If you want trees and other actors to appear in your maps you should add the `AppearsOnMapPreview` trait then run the `--refresh-map` utility command on each of your maps. [[#15731](https://github.com/OpenRA/OpenRA/pull/15731)]
+
+### Runtime adjustments
+
+* If your mod includes custom C# logic you must remove any references to `System.Drawing`. Replacement types for `Color`, `Rectangle` and `Size` are provided in the `OpenRA.Primitives` namespace.
