@@ -1,8 +1,8 @@
-The following compatibility changes have been made between release-20180314 and [next release].
+The following compatibility changes have been made between release-20180314 and release-20191117.
 Some of these changes will require manual actions on your part before you can run the [semi-automated mod updater](https://github.com/OpenRA/OpenRAModSDK/wiki/Updating-to-a-new-SDK-or-Engine-version).
 
 
-## Release 20190314 to Playtest 20190825
+## Release 20190314 to Release 20191117
 
 ### UI Changes
 
