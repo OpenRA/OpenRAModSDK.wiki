@@ -3,6 +3,11 @@ Some of these changes will require manual actions on your part before you can ru
 
 ## Hotfix release to next release
 
+### Moved SupportedFormats from chrome yaml to mod.yaml
+Custom assets browser chrome logic defining `SupportedFormats` needs to be adapted.
+`SupportedFormats` was renamed to `SupportedExtensions` and moved to the `AssetBrowser` section in `mod.yaml`. 
+[[#17539](https://github.com/OpenRA/OpenRA/pull/17539/files#diff-f8621d0f460d8f6a742ef0da790e7af6)]
+
 ### UI Changes
 * Added a new `CycleHarvestersHotkeyLogic` key handler. [[#17482](https://github.com/OpenRA/OpenRA/pull/17482/files#diff-c8661107d525a6aec4226bca095660f0)]
 
