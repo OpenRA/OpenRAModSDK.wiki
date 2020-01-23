@@ -30,7 +30,7 @@ If your mod defines or overrides the default UI, you must refer to the folllowin
 * Added coordinate display to map editor UI. [[#16442](https://github.com/OpenRA/OpenRA/pull/16442)]
 * Added new colour definitions for system UI messages. [[#16355](https://github.com/OpenRA/OpenRA/pull/16355)]
 
-In case your mod defines a custom `metrics.yaml` file, you need to add an adaption of the colors for messages to it. (See https://github.com/OpenRA/OpenRA/pull/16355/files#diff-8e81f07cdc5a9d8a5024dd61ccd0972f)
+In case your mod defines a custom `metrics.yaml` file, you need to add an adaption of the colors for messages to it. (See [[#16355](https://github.com/OpenRA/OpenRA/pull/16355/files#diff-8e81f07cdc5a9d8a5024dd61ccd0972f)])
 
 ### Manual rules adjustments
 * Add `GameSaveViewportManager` to the `Player` actor to support game save/load. [[#16411](https://github.com/OpenRA/OpenRA/pull/16411)]
