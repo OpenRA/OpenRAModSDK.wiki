@@ -1,21 +1,24 @@
-The following compatibility changes have been made between the upcoming hotfix release and the release after that.
+The following compatibility changes have been made between release-20200202 and the upcoming playtest/release.
 Some of these changes will require manual actions on your part before you can run the [semi-automated mod updater](https://github.com/OpenRA/OpenRAModSDK/wiki/Updating-to-a-new-SDK-or-Engine-version).
 
-## Hotfix release to next release
+### UI Changes
+
+Significant changes to the UI artwork and chrome yaml have been made, primarily to support the new UI scale option. If your mod inherits the UI (including `chrome.yaml`) from one of the base mods you will need to compare your `mod.yaml` with the base mod and potentially change the following:
+* The `LoadScreen` definition now includes `Image2x` and `Image3x` to specify higher resolution artwork. [[#17581](https://github.com/OpenRA/OpenRA/pull/17581)
+* The new `mainmenu-prompts.yaml` file should be referenced in `ChromeLayout`. [[#17622](https://github.com/OpenRA/OpenRA/pull/17622)]
+
+If you define your own `chrome.yaml` with UI artwork definitions, major changes are required. The file format has been overhauled, and will be automatically updated when you run the mod updater. After updating, you will need to manually adjust your artwork and the chrome regions as described in [#17494](https://github.com/OpenRA/OpenRA/pull/17494) to avoid rendering glitches. The new `--debug-chrome-regions` utility command can be used to visualize the region mappings (see [#17489](https://github.com/OpenRA/OpenRA/pull/17489#issuecomment-568200824) for more details). New `Image2x` and `Image3x` definitions should be added to specify higher resolution artwork where appropriate.
+
+If your mod does not include chrome layout directly from the `common|chrome` or `cnc|chrome` directories (which we *strongly* recommend) you will need to review the change history for [cnc/chrome](https://github.com/OpenRA/OpenRA/commits/bleed/mods/cnc/chrome) and [common/chrome](https://github.com/OpenRA/OpenRA/commits/bleed/mods/common/chrome) between 2019-12-11 and 2020-02-22 and update your definitions as appropriate.
+
+If your mod does not include the chrome metrics directly from `common|metrics.yaml` you will need to review [#17511](https://github.com/OpenRA/OpenRA/pull/17511), [#17586](https://github.com/OpenRA/OpenRA/pull/17586), [#17633](https://github.com/OpenRA/OpenRA/pull/17633) and update your definitions as appropriate.
+
+If your mod does not include hotkey definitions directly from `common|hotkeys/*.yaml` you will need to review [#17424](https://github.com/OpenRA/OpenRA/pull/17424), [#17482](https://github.com/OpenRA/OpenRA/pull/17482), [#16709](https://github.com/OpenRA/OpenRA/pull/16709), [#17490](https://github.com/OpenRA/OpenRA/pull/17490)] and update your definitions as appropriate.
 
 ### Moved SupportedFormats from chrome yaml to mod.yaml
 Custom assets browser chrome logic defining `SupportedFormats` needs to be adapted.
 `SupportedFormats` was renamed to `SupportedExtensions` and moved to the `AssetBrowser` section in `mod.yaml`. 
 [[#17539](https://github.com/OpenRA/OpenRA/pull/17539/files#diff-f8621d0f460d8f6a742ef0da790e7af6)]
 
-### UI Changes
-* Added a new `CycleHarvestersHotkeyLogic` key handler. [[#17482](https://github.com/OpenRA/OpenRA/pull/17482/files#diff-c8661107d525a6aec4226bca095660f0)]
-* There is a new `ButtonTextContrastRadius` setting for `metrics.yaml`. [[#17511](https://github.com/OpenRA/OpenRA/pull/17511/)]
-* Removed UPnP specific color definitions from metrics. [[#17633](https://github.com/OpenRA/OpenRA/pull/17633)]
-
-### Hotkey Changes
-* Added a hotkey to cycle harvesters. [[#17482](https://github.com/OpenRA/OpenRA/pull/17482/files#diff-6f917ae0665217f67555ee15ede68f76)]
-* Changed the glyph for the in-game chat close button. [[#17611](https://github.com/OpenRA/OpenRA/pull/17611/files)]
-
-### TODO:
-* https://github.com/OpenRA/OpenRA/pull/17509
+### Rule changes:
+* A new `EditorCursorLayer` trait should be added to the `EditorWorld` actor definition. [[#17509](https://github.com/OpenRA/OpenRA/pull/17509)]
