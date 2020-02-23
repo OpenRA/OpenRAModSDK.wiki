@@ -21,4 +21,5 @@ Custom assets browser chrome logic defining `SupportedFormats` needs to be adapt
 [[#17539](https://github.com/OpenRA/OpenRA/pull/17539/files#diff-f8621d0f460d8f6a742ef0da790e7af6)]
 
 ### Rule changes:
-* A new `EditorCursorLayer` trait should be added to the `EditorWorld` actor definition. [[#17509](https://github.com/OpenRA/OpenRA/pull/17509)]
+* New `EditorCursorLayer` and `EditorActionManager` traits should be added to the `EditorWorld` actor definition. [[#17509](https://github.com/OpenRA/OpenRA/pull/17509), [#16772](https://github.com/OpenRA/OpenRA/pull/16772)]
+* A new `PlayerRadarTerrain` trait should be added to the `Player` actor definition. [[#17076](https://github.com/OpenRA/OpenRA/pull/17076)]
