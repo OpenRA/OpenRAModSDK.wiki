@@ -4,7 +4,7 @@ Some of these changes will require manual actions on your part before you can ru
 ### UI Changes
 
 Significant changes to the UI artwork and chrome yaml have been made, primarily to support the new UI scale option. If your mod inherits the UI (including `chrome.yaml`) from one of the base mods you will need to compare your `mod.yaml` with the base mod and potentially change the following:
-* The `LoadScreen` definition now includes `Image2x` and `Image3x` to specify higher resolution artwork. [[#17581](https://github.com/OpenRA/OpenRA/pull/17581)
+* The `LoadScreen` definition now includes `Image2x` and `Image3x` to specify higher resolution artwork. [[#17581](https://github.com/OpenRA/OpenRA/pull/17581)]
 * The new `mainmenu-prompts.yaml` file should be referenced in `ChromeLayout`. [[#17622](https://github.com/OpenRA/OpenRA/pull/17622)]
 
 If you define your own `chrome.yaml` with UI artwork definitions, major changes are required. The file format has been overhauled, and will be automatically updated when you run the mod updater. After updating, you will need to manually adjust your artwork and the chrome regions as described in [#17494](https://github.com/OpenRA/OpenRA/pull/17494) to avoid rendering glitches. The new `--debug-chrome-regions` utility command can be used to visualize the region mappings (see [#17489](https://github.com/OpenRA/OpenRA/pull/17489#issuecomment-568200824) for more details). New `Image2x` and `Image3x` definitions should be added to specify higher resolution artwork where appropriate.
