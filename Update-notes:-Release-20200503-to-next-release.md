@@ -5,3 +5,6 @@ Some of these changes will require manual actions on your part before you can ru
 
  * https://github.com/OpenRA/OpenRA/pull/17663
  * https://github.com/OpenRA/OpenRA/pull/18633
+
+
+https://github.com/OpenRA/OpenRA/pull/18846/files
