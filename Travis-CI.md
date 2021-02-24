@@ -1,3 +1,9 @@
+
+| :warning: Warning :warning: |
+| :---------------------: |
+|  Travis CI is no longer supported in the 20210131 and newer Mod SDK releases.<br>The Mod SDK now integrates with GitHub Actions, which do not require this manual configuration. |
+
+
 Travis CI is a free continuous integration service that integrates well with GitHub.
 The OpenRA Mod SDK includes a default Travis configuration file that:
 * Tests your mod for known common errors when you push a new commit
