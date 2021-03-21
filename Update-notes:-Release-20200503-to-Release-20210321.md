@@ -1,4 +1,4 @@
-The following compatibility changes have been made between release-20200503 and playtest-20210131.
+The following compatibility changes have been made between release-20200503 and release-20210321.
 Some of these changes will require manual actions on your part before you can run the [semi-automated mod updater](https://github.com/OpenRA/OpenRAModSDK/wiki/Updating-to-a-new-SDK-or-Engine-version).
 
 :warning: This list of changes may not be complete. Please let us know if you have problems after completing these and running the mod updater! :warning:
