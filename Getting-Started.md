@@ -33,6 +33,7 @@ The following steps outline how to create a mod based on Red Alert, with files f
       * Change the `MOD_ID` value to `"ratc"`
    * In the *Packaging* section:
       * Change the `PACKAGING_COPY_ENGINE_FILES` value to `"./mods/modcontent ./mods/ra"`. This tells the SDK packaging script to copy the Content Installer and Red Alert mod files when packaging your mod for release.
+      * Set `PACKAGING_COPY_CNC_DLL` to "True". 
       * Real mods should also change `PACKAGING_INSTALLER_NAME`, `PACKAGING_WEBSITE_URL`, `PACKAGING_AUTHORS`, `PACKAGING_WINDOWS_LAUNCHER_NAME`, `PACKAGING_WINDOWS_INSTALL_DIR_NAME`, `PACKAGING_WINDOWS_REGISTRY_KEY` to appropriate values for your mod.
 6. Create a new text file `mods/ratc/credits.txt` and put your name or anything else you wish to show in the credits menu.
 7. Create a new text file `mods/ratc/weapons.yaml` and paste the following yaml definition:
