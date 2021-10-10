@@ -1,9 +1,12 @@
 # TODO
 
-- Mention https://github.com/OpenRA/OpenRA/pull/19444
-- https://github.com/OpenRA/OpenRA/pull/19335
-- https://github.com/OpenRA/OpenRA/pull/19297
-- https://github.com/OpenRA/OpenRA/pull/18728
-- https://github.com/OpenRA/OpenRA/pull/19461
-- https://github.com/OpenRA/OpenRA/pull/19666
+- Mention https://github.com/OpenRA/OpenRA/pull/19444 - "Mod defined flash image"
+- https://github.com/OpenRA/OpenRA/pull/19335 - "Overhaul player color logic"
+- https://github.com/OpenRA/OpenRA/pull/19297 - "Refactor parts of the GameSpeed system"
+- https://github.com/OpenRA/OpenRA/pull/18728 - "Replace hardcoded tilesets with mod-defined tileset loaders"
+- https://github.com/OpenRA/OpenRA/pull/19666 - "Make control group hotkeys configurable" (still open)
 - Translation https://github.com/OpenRA/OpenRA/pull/18959 / https://github.com/OpenRA/OpenRA/pull/18965/
+
+UI:
+ - https://github.com/OpenRA/OpenRA/pull/18948 - Split settings panels logic and add support for custom panels
+ - https://github.com/OpenRA/OpenRA/pull/19461 - "Display lobby options in-game on a dedicated tab"
