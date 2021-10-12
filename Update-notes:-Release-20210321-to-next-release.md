@@ -6,7 +6,10 @@
 - https://github.com/OpenRA/OpenRA/pull/18728 - "Replace hardcoded tilesets with mod-defined tileset loaders"
 - https://github.com/OpenRA/OpenRA/pull/19666 - "Make control group hotkeys configurable" (still open)
 - Translation https://github.com/OpenRA/OpenRA/pull/18959 / https://github.com/OpenRA/OpenRA/pull/18965/
+- https://github.com/OpenRA/OpenRA/pull/18916 - "Added support to detect game installations by uninstaller location"
+- https://github.com/OpenRA/OpenRA/pull/19460 - "Rebinding Chat Hotkeys"
 
 UI:
- - https://github.com/OpenRA/OpenRA/pull/18948 - Split settings panels logic and add support for custom panels
+ - https://github.com/OpenRA/OpenRA/pull/18948 - "Split settings panels logic and add support for custom panels"
  - https://github.com/OpenRA/OpenRA/pull/19461 - "Display lobby options in-game on a dedicated tab"
+ - https://github.com/OpenRA/OpenRA/pull/19503 - ""
