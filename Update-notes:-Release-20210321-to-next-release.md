@@ -13,3 +13,5 @@ UI:
  - https://github.com/OpenRA/OpenRA/pull/18948 - "Split settings panels logic and add support for custom panels"
  - https://github.com/OpenRA/OpenRA/pull/19461 - "Display lobby options in-game on a dedicated tab"
  - https://github.com/OpenRA/OpenRA/pull/19503 - ""
+ - https://github.com/OpenRA/OpenRA/pull/19681 - "Streamline sizes of several UI panels"
+ - https://github.com/OpenRA/OpenRA/pull/19677 - "Overhaul settings panel layout"
