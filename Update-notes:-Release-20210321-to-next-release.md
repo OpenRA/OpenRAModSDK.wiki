@@ -8,6 +8,7 @@
 - Translation https://github.com/OpenRA/OpenRA/pull/18959 / https://github.com/OpenRA/OpenRA/pull/18965/
 - https://github.com/OpenRA/OpenRA/pull/18916 - "Added support to detect game installations by uninstaller location"
 - https://github.com/OpenRA/OpenRA/pull/19460 - "Rebinding Chat Hotkeys"
+- https://github.com/OpenRA/OpenRA/pull/19780 - "Update to .NET 6"
 
 UI:
  - https://github.com/OpenRA/OpenRA/pull/18948 - "Split settings panels logic and add support for custom panels"
