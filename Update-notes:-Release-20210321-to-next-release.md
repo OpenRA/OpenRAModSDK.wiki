@@ -16,3 +16,4 @@ UI:
  - https://github.com/OpenRA/OpenRA/pull/19503 - ""
  - https://github.com/OpenRA/OpenRA/pull/19681 - "Streamline sizes of several UI panels"
  - https://github.com/OpenRA/OpenRA/pull/19677 - "Overhaul settings panel layout"
+ - https://github.com/OpenRA/OpenRA/pull/19143 - "Asset Browser File Formats were split into groups"
