@@ -13,7 +13,8 @@
 UI:
  - https://github.com/OpenRA/OpenRA/pull/18948 - "Split settings panels logic and add support for custom panels"
  - https://github.com/OpenRA/OpenRA/pull/19461 - "Display lobby options in-game on a dedicated tab"
- - https://github.com/OpenRA/OpenRA/pull/19503 - ""
+ - https://github.com/OpenRA/OpenRA/pull/19503 - "Fix faction suffix chrome issues"
  - https://github.com/OpenRA/OpenRA/pull/19681 - "Streamline sizes of several UI panels"
  - https://github.com/OpenRA/OpenRA/pull/19677 - "Overhaul settings panel layout"
  - https://github.com/OpenRA/OpenRA/pull/19143 - "Asset Browser File Formats were split into groups"
+ - https://github.com/OpenRA/OpenRA/pull/19895 - "Create overlays dropdown"
