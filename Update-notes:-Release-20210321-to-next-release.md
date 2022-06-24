@@ -19,3 +19,5 @@ UI:
  - https://github.com/OpenRA/OpenRA/pull/19677 - "Overhaul settings panel layout"
  - https://github.com/OpenRA/OpenRA/pull/19143 - "Asset Browser File Formats were split into groups"
  - https://github.com/OpenRA/OpenRA/pull/19895 - "Create overlays dropdown"
+...
+ - https://github.com/OpenRA/OpenRA/pull/20033 - Add support for readonly hotkeys and expose chat input hotkeys
