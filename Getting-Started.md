@@ -22,7 +22,7 @@ The following steps outline how to create a mod based on Red Alert, with files f
    * In the `Weapons` section add a line `ratc|weapons.yaml` at the bottom of the list.  This tells the game what file to load your custom rule overrides from.
    * In the `ModContent` section update the mod title defined in `InstallPromptMessage`.
    * Define a new `ModCredits` section at the bottom of the file:
-   ```
+   ```miniyaml
    ModCredits:
    	ModCreditsFile: ratc|credits.txt
    	ModTabTitle: Tesla Coil Example
@@ -37,7 +37,7 @@ The following steps outline how to create a mod based on Red Alert, with files f
       * Real mods should also change `PACKAGING_INSTALLER_NAME`, `PACKAGING_WEBSITE_URL`, `PACKAGING_AUTHORS`, `PACKAGING_WINDOWS_LAUNCHER_NAME`, `PACKAGING_WINDOWS_INSTALL_DIR_NAME`, `PACKAGING_WINDOWS_REGISTRY_KEY` to appropriate values for your mod.
 6. Create a new text file `mods/ratc/credits.txt` and put your name or anything else you wish to show in the credits menu.
 7. Create a new text file `mods/ratc/weapons.yaml` and paste the following yaml definition:
-   ```
+   ```miniyaml
    TeslaLaser:
    	ReloadDelay: 40
    	Range: 7c512
@@ -56,7 +56,7 @@ The following steps outline how to create a mod based on Red Alert, with files f
    ```
    to define the new laser weapon that the Tesla Coil will fire.
 8. Create a new text file `mods/ratc/rules.yaml` and paste the following yaml definition:
-   ```
+   ```miniyaml
    TSLA:
    	Armament:
    		Weapon: TeslaLaser
@@ -88,6 +88,6 @@ The following steps outline how to clone the `cnc` mod to create your own SDK-ho
 
 You should now have a functioning stand-alone clone of the `cnc` mod that you can adapt / replace piece by piece with your own project!
 
-If you don't plan on including any custom C# logic in your mod then you should delete `ExampleMod.sln` and the `OpenRA.Mods.Example` directory. If you do plan on including custom logic, then you will need to make some futher changes that are explained in [this video](https://www.youtube.com/watch?v=l-I-uegOe9Y&feature=youtu.be&list=PLfB8AMhujfIsFdjQ2-aFaupkyDUKNjmnP&t=43).
+If you don't plan on including any custom C# logic in your mod then you should delete `ExampleMod.sln` and the `OpenRA.Mods.Example` directory. If you do plan on including custom logic, then you will need to make some further changes that are explained in [this video](https://www.youtube.com/watch?v=l-I-uegOe9Y&feature=youtu.be&list=PLfB8AMhujfIsFdjQ2-aFaupkyDUKNjmnP&t=43).
 
 If you would like to adapt an existing mod to the SDK, then the steps are largely the same as above.  Copy your mod files to the SDK mod directory, and if you have custom code copy these files to the root of the repository.  The main difference is that you may need to update your mod to be compatible with the latest engine release.  If your mod already targets `bleed` then you probably already know how to do this; just update `ENGINE_VERSION` in mod.config to reference the upstream commit that you are targeting and you should be set.  Otherwise, see [[Updating to a new SDK or Engine version]] for instructions on how to update your mod to to the latest engine.
