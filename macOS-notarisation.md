@@ -1,5 +1,5 @@
 * [Enroll to the Apple developer program](https://developer.apple.com/programs/enroll/) `MACOS_DEVELOPER_USERNAME` is your e-Mail address
 * [Create a new Certificate: Developer ID Application](https://developer.apple.com/account/resources/certificates/add) `MACOS_DEVELOPER_IDENTITY` is displayed on the top right. Asks you to set `MACOS_DEVELOPER_CERTIFICATE_PASSWORD`
 * [Create a certificate signing request:](https://help.apple.com/developer-account/#/devbfa00fef7) `Certificate Assistant` is in the menu bar
-* Export certificate as `.pb12` and generate `base64 certificate.p12 | pbcopy` to paste into `MACOS_DEVELOPER_CERTIFICATE_BASE64`.
+* Export certificate as `.p12` and generate `base64 certificate.p12 | pbcopy` to paste into `MACOS_DEVELOPER_CERTIFICATE_BASE64`.
 * [Create an app-specific password](https://support.apple.com/en-us/HT204397) `MACOS_DEVELOPER_PASSWORD`
