@@ -5,7 +5,7 @@
 - https://github.com/OpenRA/OpenRA/pull/19297 - "Refactor parts of the GameSpeed system"
 - https://github.com/OpenRA/OpenRA/pull/18728 - "Replace hardcoded tilesets with mod-defined tileset loaders"
 - https://github.com/OpenRA/OpenRA/pull/19666 - "Make control group hotkeys configurable" (still open)
-- Translation https://github.com/OpenRA/OpenRA/pull/18959 / https://github.com/OpenRA/OpenRA/pull/18965/
+- Translation https://github.com/OpenRA/OpenRA/pull/18959, / https://github.com/OpenRA/OpenRA/pull/18965, https://github.com/OpenRA/OpenRA/pull/19847
 - https://github.com/OpenRA/OpenRA/pull/18916 - "Added support to detect game installations by uninstaller location"
 - https://github.com/OpenRA/OpenRA/pull/19460 - "Rebinding Chat Hotkeys"
 - https://github.com/OpenRA/OpenRA/pull/19780 - "Update to .NET 6"
