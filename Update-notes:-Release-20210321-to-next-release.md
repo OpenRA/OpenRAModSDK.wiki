@@ -11,6 +11,7 @@
 - https://github.com/OpenRA/OpenRA/pull/19780 - "Update to .NET 6"
 - https://github.com/OpenRA/OpenRA/pull/19666 - "Make control group hotkeys configurable" -> New `ControlGroups` trait on `^BaseWorld` and UI changes
 - https://github.com/OpenRA/OpenRA/pull/19504 - "Allow mods to replace UnitOrderGenerator with their own default."
+- https://github.com/OpenRA/OpenRA/pull/18773 - Removed hard-coded .vqa assumptions from the engine
 
 UI:
  - https://github.com/OpenRA/OpenRA/pull/18948 - "Split settings panels logic and add support for custom panels"
