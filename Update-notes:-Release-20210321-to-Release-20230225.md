@@ -1,4 +1,4 @@
-# TODO
+# General
 
 - Mention https://github.com/OpenRA/OpenRA/pull/19444 - "Mod defined flash image"
 - https://github.com/OpenRA/OpenRA/pull/19335 - "Overhaul player color logic"
@@ -12,7 +12,7 @@
 - https://github.com/OpenRA/OpenRA/pull/19504 - "Allow mods to replace UnitOrderGenerator with their own default."
 - https://github.com/OpenRA/OpenRA/pull/18773 - Removed hard-coded .vqa assumptions from the engine
 
-UI:
+# UI
  - https://github.com/OpenRA/OpenRA/pull/18948 - "Split settings panels logic and add support for custom panels"
  - https://github.com/OpenRA/OpenRA/pull/19461 - "Display lobby options in-game on a dedicated tab"
  - https://github.com/OpenRA/OpenRA/pull/19503 - "Fix faction suffix chrome issues"
