@@ -46,6 +46,7 @@ The following steps outline how to create a mod based on Red Alert, with files f
       		Width: 85
       		HitAnim: burn-m
    		ZOffset: 2047
+        ValidTargets: Ground, Water, GroundActor, WaterActor
    	Warhead@1Dam: SpreadDamage
    		Spread: 42
    		Damage: 36000
